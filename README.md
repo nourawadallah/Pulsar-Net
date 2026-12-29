@@ -37,7 +37,7 @@ python -m streamlit run app.py
 
 **To explore the notebook:**
 
-Download `HTRU_2.csv` from the [HTRU2 dataset](https://www.kaggle.com/datasets/charitarth/pulsar-dataset-htru2), place it in the project directory, then:
+Download the [HTRU2 dataset](https://www.kaggle.com/datasets/charitarth/pulsar-dataset-htru2), place it in the project directory, then:
 
 ```bash
 jupyter notebook pulsar_net.ipynb
