@@ -8,8 +8,6 @@ Pulsars are rapidly rotating neutron stars that emit beams of radio waves. Radio
 
 Pulsar-Net classifies **pulsar candidates as real pulsars or non-pulsars** using statistical features extracted from their radio signals.
 
-**[Try the live demo](https://pulsar-net.streamlit.app/)**
-
 ---
 
 ## The Data
