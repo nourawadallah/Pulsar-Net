@@ -2,9 +2,9 @@ pandas
 numpy
 matplotlib
 seaborn
-scikit-learn
-xgboost
+scikit-learn==1.6.1
+xgboost==3.4.1
 shap
-joblib
+joblib==1.6.0
 jupyter
 streamlit

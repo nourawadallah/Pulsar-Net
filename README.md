@@ -32,7 +32,7 @@ On the test set, XGBoost achieved **90% recall**, **84% precision** and **0.934 
 git clone https://github.com/nourawadallah/pulsar-net.git
 cd pulsar-net
 pip install -r requirements.txt
-streamlit run app.py
+python -m streamlit run app.py
 ```
 
 To explore the notebook, download `HTRU_2.csv`, place it in the project directory and run `jupyter notebook pulsar_net.ipynb`.
